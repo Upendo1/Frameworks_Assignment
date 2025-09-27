@@ -26,6 +26,6 @@ Once downloaded, place the metadata.csv file in the **project root folder** so t
 1. **Install dependencies**:
    pip install -r requirements.txt
 
-2. **Running the app
+2. **Running the app**:
    streamlit run cord19_app.py
    
